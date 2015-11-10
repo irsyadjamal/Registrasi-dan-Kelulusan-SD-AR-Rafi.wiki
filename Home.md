@@ -1,0 +1,2 @@
+# Perguruan Ar-Rafi
+Perguruan Ar-Rafi adalah salah satu sekolah yang terdiri atas TK dan SD Ar-RAfi yang terletak di Jl. Sekejati III No.20, Kiaracondong – Bandung. SD Ar-Rafi memiliki akreditas A (Amat Baik)
